@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="uz"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Sport tayyorgarligi sxemalari</title>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;700&family=Oswald:wght@500;600&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#0e1f3b;--g:#6fdc9a;--r:#ff8a96;--db:#6fb4ff;--pu:#c3a3ff;--bg:#eef2f7;--glass:rgba(255,255,255,.75);--nav:rgba(255,255,255,.78);--chip:#fff;--card:#fff;--dot:rgba(100,116,140,.28)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--ink:#e8eefb;--bg:#0f1a2e;--glass:rgba(255,255,255,.06);--nav:rgba(15,26,46,.8);--chip:#1b2a47;--card:#16233d;--dot:rgba(160,180,210,.25)}}
+*{box-sizing:border-box}
+body{margin:0;font:16px/1.5 Manrope,system-ui,sans-serif;color:var(--ink);background:var(--bg);min-height:100vh;overflow-x:hidden;padding-top:env(safe-area-inset-top,0px)}
+.blob{position:fixed;border-radius:50%;filter:blur(90px);opacity:.4;z-index:-1;animation:drift 20s ease-in-out infinite alternate}
+.b1{width:46vw;height:46vw;left:-12vw;top:-10vw;background:#8cc4ff}.b2{width:40vw;height:40vw;right:-10vw;top:25vh;background:#9be8c0;animation-delay:-8s}.b3{width:34vw;height:34vw;left:30vw;bottom:-14vw;background:#d9b3ff;animation-delay:-14s}
+@keyframes drift{to{transform:translate(6vw,5vh) scale(1.15)}}
+header{position:sticky;top:0;z-index:20;display:flex;gap:10px;flex-wrap:wrap;justify-content:space-between;padding:10px 4%;background:var(--nav);backdrop-filter:blur(16px);border-bottom:1px solid rgba(128,140,160,.2)}
+nav{display:flex;gap:8px;flex-wrap:wrap}
+nav button{display:flex;align-items:center;gap:8px;padding:5px 16px 5px 5px;border:1px solid rgba(128,140,160,.25);border-radius:999px;background:var(--chip);color:var(--ink);font:700 14px Manrope;cursor:pointer;transition:.25s}
+nav b{display:grid;place-items:center;width:28px;height:28px;border-radius:6px;background:var(--c);color:#0e1f3b;font:600 14px Oswald}
+nav button:hover{transform:translateY(-2px)}nav button.on{background:var(--ink);color:var(--bg)}
+#langs{display:inline-flex;padding:3px;background:rgba(128,140,160,.25);border-radius:999px}
+#langs button{border:0;background:none;border-radius:999px;padding:6px 14px;font:700 14px Manrope;color:var(--ink);cursor:pointer;transition:.25s}
+#langs .on{background:linear-gradient(135deg,var(--db),#a9d3ff);color:#0e1f3b;box-shadow:0 4px 12px #6fb4ff66}
+.page{display:none;max-width:1200px;margin:auto;padding:36px 4% 70px}.page.on{display:block}
+.hero{position:relative}
+.ghost{position:absolute;right:0;top:-.15em;font:600 clamp(110px,22vw,280px)/1 Oswald;color:transparent;-webkit-text-stroke:2px rgba(128,140,160,.22);pointer-events:none;animation:ghost 1.2s backwards}
+h1{position:relative;margin:0 0 14px;max-width:820px;font:600 clamp(28px,4.6vw,56px)/1.08 Oswald;animation:title 1s .1s backwards}
+.stripes{height:8px;width:min(360px,60%);border-radius:8px;background:linear-gradient(90deg,var(--g) 0 25%,var(--db) 0 50%,var(--pu) 0 75%,var(--r) 0);transform-origin:left;animation:growx 1s .3s backwards}
+.hint{margin:14px 0 0;font-size:14px;opacity:.7}
+.map{margin-top:26px;padding:56px 30px 50px;border-radius:36px;border:1px solid rgba(128,140,160,.25);background:radial-gradient(circle,var(--dot) 1.4px,transparent 2px) 0 0/24px 24px,var(--glass)}
+.grid{position:relative;display:grid;grid-template-columns:repeat(3,1fr);gap:80px 30px;align-items:start}
+svg.lines{position:absolute;inset:0;width:100%;height:100%;overflow:visible;pointer-events:none;z-index:0;color:var(--ink)}
+.lines .l{fill:none;stroke-opacity:.8;stroke-width:3;stroke-linecap:round;stroke-dasharray:8 8;animation:flow 1s linear infinite,fade .8s 1s backwards;transition:stroke-width .3s,stroke-opacity .3s}
+.lines .sd{stroke-opacity:.45;stroke-width:2}.lines .hot{stroke-opacity:1;stroke-width:5}
+@keyframes flow{to{stroke-dashoffset:-16}}@keyframes fade{from{opacity:0}}
+.t{--c:var(--db);position:relative;z-index:1;width:100%;display:flex;flex-direction:column;align-items:center;gap:14px;padding:0;border:0;background:none;color:var(--ink);cursor:pointer;animation:rise .7s calc(var(--i)*80ms + .2s) backwards}
+.g{--c:var(--g)}.b{--c:var(--db)}.pu{--c:var(--pu)}.r{--c:var(--r)}
+.n{display:grid;place-items:center;width:54px;height:54px;border-radius:6px;background:var(--c);color:#0e1f3b;font:600 21px Oswald;box-shadow:0 0 0 5px var(--bg),0 0 0 7px var(--c),0 10px 22px color-mix(in srgb,var(--c) 60%,transparent);transition:transform .35s cubic-bezier(.2,.8,.2,1.4);animation:ring 3.2s calc(var(--i)*-.4s) ease-in-out infinite}
+.big .n{width:72px;height:72px;font-size:28px;border-radius:8px}
+.n svg{width:46px;height:46px}
+@keyframes ring{50%{box-shadow:0 0 0 5px var(--bg),0 0 0 13px color-mix(in srgb,var(--c) 25%,transparent),0 10px 22px color-mix(in srgb,var(--c) 60%,transparent)}}
+.cap{max-width:240px;text-align:center;font:500 clamp(11px,1.35vw,18px)/1.25 Oswald;letter-spacing:.02em;padding-bottom:6px;background:linear-gradient(var(--c),var(--c)) 50% 100%/22px 4px no-repeat;transition:background-size .4s}
+.t:hover .n,.t:focus-visible .n{transform:scale(1.18) rotate(-8deg)}
+.t:hover .cap,.t:focus-visible .cap{background-size:100% 4px}
+.t{outline:none}.map:has(.t:hover) .t:not(:hover){opacity:.5}
+.t{transition:opacity .3s}
+@keyframes rise{from{opacity:0;transform:translateY(28px) scale(.9)}}
+@keyframes growx{from{transform:scaleX(0)}}@keyframes title{from{opacity:0;transform:translateY(30px)}}@keyframes ghost{from{opacity:0;transform:translateX(60px)}}
+#pop{position:fixed;inset:0;z-index:60;display:grid;place-items:center;padding:20px;background:rgba(14,31,59,.5);backdrop-filter:blur(5px);opacity:0;pointer-events:none;transition:opacity .25s}
+#pop.on{opacity:1;pointer-events:auto}
+.card{position:relative;overflow:hidden;width:min(520px,100%);padding:30px 28px 28px;border-radius:24px;background:var(--card);border-top:8px solid var(--c);box-shadow:0 30px 80px rgba(0,0,0,.4);transform:translateY(40px) scale(.94) rotate(-1.5deg);transition:transform .4s cubic-bezier(.2,.9,.3,1.3)}
+#pop.on .card{transform:none}
+.card:before{content:'';position:absolute;right:-60px;top:-60px;width:180px;height:180px;border-radius:50%;background:var(--c);opacity:.2}
+.card h3{position:relative;margin:0 40px 12px 0;font:600 24px/1.15 Oswald}
+.card p{position:relative;margin:0;font-size:17px;line-height:1.65}
+.x{position:absolute;top:14px;right:14px;width:34px;height:34px;border:0;border-radius:50%;background:rgba(128,140,160,.25);font:22px/1 Manrope;color:var(--ink);cursor:pointer}
+@media(max-width:800px){.grid{gap:56px 6px}.map{padding:34px 8px}.n{width:40px;height:40px;font-size:16px}.big .n{width:50px;height:50px}.n svg{width:32px;height:32px}.cap{max-width:100%}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important}}
+.card{background:linear-gradient(145deg,var(--c),color-mix(in srgb,var(--c) 50%,#fff));color:#0e1f3b;border-top:0;border-radius:34px;padding:36px 30px 26px;width:min(540px,100%)}
+.card:before{width:260px;height:260px;right:-70px;top:-70px;background:#fff;opacity:.3}
+.card .no{position:absolute;right:22px;bottom:-34px;font:600 180px/1 Oswald;color:rgba(255,255,255,.5);pointer-events:none}
+.card h3{font-size:28px;color:#0e1f3b}
+.card p{background:rgba(255,255,255,.6);padding:16px 18px;border-radius:18px;margin-top:14px}
+.x{background:rgba(255,255,255,.65)}
+.nv{position:relative;display:flex;gap:10px;margin-top:18px}
+.nv button{border:0;border-radius:999px;padding:10px 20px;background:#0e1f3b;color:#fff;font:700 15px Manrope;cursor:pointer;transition:transform .2s}.nv button:hover{transform:scale(1.1)}
+#pop.on .card h3,#pop.on .card p{animation:rise .5s .15s backwards}
+</style></head><body>
+<i class="blob b1"></i><i class="blob b2"></i><i class="blob b3"></i>
+<header><nav id="tabs"></nav><div id="langs"></div></header>
+<main id="app"></main>
+<div id="pop"><div class="card"><button class="x" aria-label="×">×</button><span class="no"></span><h3></h3><p></p><div class="nv"><button class="pv">←</button><button class="nx">→</button></div></div></div>
+<script>
+const L=['uz','ru','en'];let li=0,pg=0;const t=s=>s.split('|')[li];
+const ICO='<svg viewBox="0 0 64 64" fill="none" stroke="#0e1f3b" stroke-width="3.5" stroke-linecap="round"><rect x="8" y="24" width="7" height="16" rx="2"/><path d="M15 32h34"/><rect x="49" y="24" width="7" height="16" rx="2"/></svg>';
+const P=[{n:'Sport natijasi|Спортивный результат|Sports result',h:'Sport natijasi va sportchini tayyorlash tizimi|Спортивный результат и система подготовки спортсмена|Sports result and the athlete training system',tabc:'var(--db)',d:[
+['b big top','Sport natijasi|Спортивный результат|Sports result','Butun tayyorgarlikning yakuniy maqsadi — musobaqadagi aniq o‘lchanadigan yutuq.|Конечная цель всей подготовки — измеримое достижение на соревновании.|The final goal of all preparation: a measurable achievement in competition.'],
+['g big','Sportchini tayyorlashning tibbiy-biologik ta’minoti|Медико-биологическое обеспечение подготовки спортсмена|Medical and biological support of athlete training','Salomatlik nazorati, tiklanish, ovqatlanish va yuklamani tibbiy jihatdan boshqarish.|Контроль здоровья, восстановление, питание и медицинское управление нагрузкой.|Health monitoring, recovery, nutrition and medical management of training load.'],
+['b big inv','Sport pedagogik jarayoni|Спортивно-педагогический процесс|Sports pedagogical process','Trener va sportchining o‘qitish, mashq qildirish va tarbiyalashga qaratilgan birgalikdagi faoliyati.|Совместная деятельность тренера и спортсмена по обучению, тренировке и воспитанию.|Joint work of coach and athlete aimed at teaching, training and upbringing.'],
+['pu big','Sportchini tayyorlashning psixologik ta’minoti|Психологическое обеспечение подготовки спортсмена|Psychological support of athlete training','Motivatsiya, stressga chidamlilik va musobaqa oldi ruhiy holatini boshqarish.|Мотивация, стрессоустойчивость и управление предстартовым состоянием.|Motivation, stress resilience and management of pre-competition state.'],
+['g','Tanlangan sport turi nazariyasi va uslubiyati|Теория и методика избранного вида спорта|Theory and methodology of the chosen sport','Muayyan sport turining texnikasi, taktikasi va tayyorgarlik usullari.|Техника, тактика и методы подготовки в конкретном виде спорта.|Technique, tactics and training methods of a specific sport.'],null,
+['pu','Sport mashg‘uloti nazariyasi va uslubiyati|Теория и методика спортивной тренировки|Theory and methodology of sports training','Yuklamani rejalashtirish, davrlashtirish va mashg‘ulot qurilish tamoyillari.|Планирование нагрузки, периодизация и принципы построения тренировки.|Load planning, periodization and principles of structuring training.'],
+['g','Organizmning moslashuvchanlik qonuniyatlari|Закономерности адаптации организма|Laws of the body’s adaptation','Organizm jismoniy yuklamaga qanday moslashishi va qachon charchashi haqidagi qonuniyatlar.|Как организм приспосабливается к нагрузке и когда наступает утомление.|How the body adapts to physical load and when fatigue sets in.'],null,
+['pu','Organizmning rivojlanish qonuniyatlari|Закономерности развития организма|Laws of the body’s development','Yosh bosqichlari bo‘yicha o‘sish va jismoniy sifatlarning rivojlanish davrlari.|Возрастные этапы роста и периоды развития физических качеств.|Age stages of growth and development periods of physical qualities.']]},
+{n:'Jismoniy tarbiya tizimi|Система физического воспитания|Physical education system',h:'Jismoniy tarbiya tizimining umumiy tamoyillari|Общие принципы системы физического воспитания|General principles of the physical education system',tabc:'var(--r)',d:[
+['r top','Jismoniy tarbiya tizimining umumiy tamoyillari|Общие принципы системы физического воспитания|General principles of the physical education system','Tizim qurilishi va amalga oshirilishini belgilovchi asosiy yo‘l-yo‘riqlar.|Основные ориентиры построения и реализации системы.|Core guidelines that shape how the system is built and applied.'],
+['g','Shaxsni garmonal rivojlantirish tamoyillari|Принципы гармоничного развития личности|Principles of harmonious personal development','Jismoniy, aqliy va ma’naviy sifatlarni uyg‘un rivojlantirish.|Согласованное развитие физических, умственных и нравственных качеств.|Balanced growth of physical, mental and moral qualities.'],
+['b c2','Hayotiy faoliyatga aloqadorlik tamoyillari|Принципы связи с жизнедеятельностью|Principles of connection to real life','Jismoniy tarbiya mehnat va kundalik hayot talablari bilan bog‘lanadi.|Физическое воспитание связано с требованиями труда и повседневной жизни.|Physical education is tied to the demands of work and daily life.'],
+['pu','Sog‘lomlashtirishga yo‘naltirilgan tamoyillar|Принципы оздоровительной направленности|Health-oriented principles','Har bir mashg‘ulot salomatlikni mustahkamlashga xizmat qilishi lozim.|Каждое занятие должно служить укреплению здоровья.|Every session should serve to strengthen health.'],
+['g','Shaxsni har tomonlama jismoniy tarbiyalash|Всестороннее физическое воспитание личности|All-round physical education of the person','Barcha jismoniy sifatlar — kuch, tezlik, chidamlilik, chaqqonlikni rivojlantirish.|Развитие всех физических качеств: силы, быстроты, выносливости, ловкости.|Developing all physical qualities: strength, speed, endurance, agility.'],
+['b c2','Hayotiy faoliyatning muhim psixofiziologik shartlarini yaratish|Создание важных психофизиологических условий жизнедеятельности|Creating key psychophysiological conditions for life','Uyqu, dam olish va ruhiy muvozanat uchun qulay sharoit yaratish.|Создание условий для сна, отдыха и психического равновесия.|Providing conditions for sleep, rest and mental balance.'],
+['pu','Psixofiziologik imkoniyatlarga muvofiqlik|Соответствие психофизиологическим возможностям|Conformity to psychophysiological capabilities','Yuklama shug‘ullanuvchining yoshi va tayyorgarligiga mos bo‘lishi kerak.|Нагрузка должна соответствовать возрасту и подготовленности занимающегося.|Load must match the age and fitness of the participant.'],
+['g','Ta’lim-tarbiya jarayonining pedagogik ta’siri|Педагогическое воздействие учебно-воспитательного процесса|Pedagogical influence of the educational process','O‘qitish orqali bilim, ko‘nikma va axloqiy qadriyatlar shakllanadi.|Через обучение формируются знания, навыки и нравственные ценности.|Teaching builds knowledge, skills and moral values.'],
+['b c2','Muntazam ravishda harakat faoliyatining yangi shakllarini o‘zlashtirish|Регулярное освоение новых форм двигательной деятельности|Regularly mastering new forms of motor activity','Doimiy mashq va yangi harakatlarni o‘rganish orqali ko‘nikmalar kengayadi.|Регулярные занятия и новые движения расширяют двигательный опыт.|Regular practice and new movements broaden motor skills.'],
+['pu','Salomatlikni mustahkamlashning ilmiy asoslangan yondashuvlari|Научно обоснованные подходы к укреплению здоровья|Science-based approaches to strengthening health','Dalillarga asoslangan usullar: yuklama, tiklanish va profilaktika.|Методы с доказательной базой: нагрузка, восстановление и профилактика.|Evidence-based methods: load, recovery and prevention.'],
+['g','Shaxsning jismoniy madaniyatini tarbiyaning boshqa turlari bilan birgalikda shakllantirish|Формирование физической культуры личности совместно с другими видами воспитания|Shaping physical culture together with other types of upbringing','Aqliy, axloqiy va estetik tarbiya bilan uyg‘unlikda ish olib boriladi.|Работа ведётся в единстве с умственным, нравственным и эстетическим воспитанием.|Work is done in unity with mental, moral and aesthetic education.'],
+['b c2','Pedagogik ta’sirning amaliy xususiyatlari|Практические особенности педагогического воздействия|Practical features of pedagogical influence','Metod, vosita va shakllarni real vaziyatga qarab tanlash.|Выбор методов, средств и форм с учётом реальной ситуации.|Choosing methods, means and forms to fit the real situation.'],
+['pu','Mashg‘ulotlarda aniq shaxsga qaratilgan sog‘lomlashtirish dasturlaridan foydalanish|Использование оздоровительных программ, ориентированных на конкретную личность|Using wellness programs tailored to the specific person','Har bir odamning holatiga moslangan individual dasturlar.|Индивидуальные программы, подобранные под состояние каждого человека.|Individual programs adapted to each person’s condition.']]}];
+
+const HINT=['Doiralar ustiga bosing — batafsil izoh chiqadi|Нажмите на круг — откроется пояснение|Tap any circle to see its explanation'];
+const POS=[[1,2],[2,1],[2,2],[2,3],[3,1],[3,3],[4,1],[4,3]];
+const pos=i=>pg==0?POS[i]:(i==0?[1,'1/-1']:[2+Math.floor((i-1)/3),1+(i-1)%3]);
+const EDGES=[[[2,0],[1,2],[3,2],[1,4],[4,6],[3,5],[5,7]],
+[[0,1,'v'],[0,2,'v'],[0,3,'v'],[1,4],[4,7],[7,10],[2,5],[5,8],[8,11],[3,6],[6,9],[9,12],[4,5,'s'],[5,6,'s'],[7,8,'s'],[8,9,'s'],[10,11,'s'],[11,12,'s']]];
+const el=id=>document.getElementById(id);
+function render(){const p=P[pg];let n=0;
+el('tabs').innerHTML=P.map((q,i)=>`<button class="${i==pg?'on':''}" data-p="${i}" style="--c:${q.tabc}"><b>${i+1}</b>${t(q.n)}</button>`).join('');
+el('langs').innerHTML=L.map((l,i)=>`<button class="${i==li?'on':''}" data-l="${i}">${l.toUpperCase()}</button>`).join('');
+document.documentElement.lang=L[li];
+el('app').innerHTML=`<section class="page on"><div class="hero"><div class="ghost">0${pg+1}</div><h1>${t(p.h)}</h1><div class="stripes"></div><p class="hint">${t(HINT[0])}</p></div><div class="map"><div class="grid">`+p.d.map(d=>{if(!d)return'';const i=n++,[r,c]=pos(i);return`<button class="t ${d[0]}" style="--i:${i};grid-row:${r};grid-column:${c}" data-i="${i}"><span class="n">${d[0].includes('inv')?ICO:i+1}</span><span class="cap">${t(d[1])}</span></button>`}).join('')+`</div></div></section>`;
+requestAnimationFrame(draw);setTimeout(draw,400)}
+function draw(){const g=document.querySelector('.grid');if(!g)return;
+const R=[...g.querySelectorAll('.t')].map(x=>({x:x.offsetLeft+x.offsetWidth/2,t:x.offsetTop,h:x.offsetHeight,r:x.querySelector('.n').offsetWidth/2,c:getComputedStyle(x).getPropertyValue('--c')||'#6fb4ff'}));
+let h='<defs><marker id="ah" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="currentColor"/></marker></defs>';
+EDGES[pg].forEach(([a,b,m])=>{const A=R[a],B=R[b];if(!A||!B)return;let p;
+const dy=(B.t+B.r)-(A.t+A.r),dx=B.x-A.x;
+if(m=='v'||Math.abs(dy)>Math.abs(dx)){const dn=dy>0,y1=dn?A.t+A.h:A.t,y2=dn?B.t:B.t+B.h,k=(y1+y2)/2;p=`M${A.x} ${y1}C${A.x} ${k} ${B.x} ${k} ${B.x} ${y2}`}
+else{const d=dx>0?1:-1,x1=A.x+d*A.r,x2=B.x-d*B.r,k=(x1+x2)/2,y1=A.t+A.r,y2=B.t+B.r;p=`M${x1} ${y1}C${k} ${y1} ${k} ${y2} ${x2} ${y2}`}
+h+=`<path class="l ${m=='s'?'sd':''}" style="stroke:${B.c}" d="${p}" data-a="${a}" data-b="${b}" ${m=='s'?'':'marker-end="url(#ah)"'}/>`});
+let s=g.querySelector('svg.lines');if(!s){s=document.createElementNS('http://www.w3.org/2000/svg','svg');s.setAttribute('class','lines');g.prepend(s)}s.innerHTML=h}
+addEventListener('resize',draw);document.fonts&&document.fonts.ready.then(draw);
+document.addEventListener('mouseover',e=>{const x=e.target.closest('.t');document.querySelectorAll('.lines .l').forEach(p=>p.classList.toggle('hot',!!x&&(p.dataset.a==x.dataset.i||p.dataset.b==x.dataset.i)))});
+const items=()=>P[pg].d.filter(Boolean);const pop=el('pop');let cur=0;
+function show(i){cur=i;const d=items()[i],tl=document.querySelectorAll('.t')[i];pop.style.setProperty('--c',getComputedStyle(tl).getPropertyValue('--c'));pop.querySelector('.no').textContent=i+1;pop.querySelector('h3').textContent=t(d[1]);pop.querySelector('p').textContent=t(d[2]);pop.classList.add('on')}
+document.addEventListener('click',e=>{
+const b=e.target.closest('[data-l]');if(b){li=+b.dataset.l;render();return}
+const tb=e.target.closest('[data-p]');if(tb){pg=+tb.dataset.p;render();scrollTo(0,0);return}
+const nb=e.target.closest('.nv button');if(nb){const m=items().length;show((cur+(nb.classList.contains('nx')?1:m-1))%m);return}
+const tl=e.target.closest('.t');if(tl){show(+tl.dataset.i);return}
+if(e.target===pop||e.target.closest('.x'))pop.classList.remove('on')});
+addEventListener('keydown',e=>{if(e.key=='Escape')pop.classList.remove('on')});
+render();
+</script></body></html>
